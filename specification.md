@@ -34,6 +34,7 @@ UC2 <|-- UC4
 UC2 <|-- UC5
 UC2 <|-- UC6
 @enduml
+
 </details>
 
 ![](specification.png)
