@@ -55,8 +55,8 @@ Admin -> (Remove Product)
 </details>
 
 
-![](specification.png)
-![](UseCaseDiagram.png)
+![](specification/specification.png)
+![](specification/UseCaseDiagram.png)
 
 ### Сценарий "Добавить статью"
 Сценарий 1: Вход в систему
