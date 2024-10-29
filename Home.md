@@ -8,3 +8,4 @@
 * [Стратегия дизайна](design-strategy)
 * [спецификация](specification)
 * [Задание 1](exercise1)
+* [Задание 2](exercise2)
