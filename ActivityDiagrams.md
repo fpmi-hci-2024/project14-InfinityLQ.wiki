@@ -16,6 +16,8 @@ stop
 
 </details>
 
+![](ActivityDiagrams/AddArticle.png)
+
 <details>
     <summary>Диаграмма 2: Процесс просмотра статьи на языке PlantUML</summary>
 
@@ -33,7 +35,7 @@ stop
 
 </details>
 
-![](ActivityDiagrams/AddArticle.png)
+
 ![](ActivityDiagrams/ViewArticle.png)
 
 ### Введение
