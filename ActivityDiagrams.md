@@ -1,5 +1,6 @@
 <details>
-    <summary>Диаграмма 1:Процесс добавления статьи на языке PlantUML</summary>
+    <summary>Диаграмма 1:Процесс добавления статьи на языке PlantUML
+    </summary>
 
 @startuml AddArticle
 start
