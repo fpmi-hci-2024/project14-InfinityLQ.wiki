@@ -74,3 +74,24 @@ class Blog {
 ![](ClassDiagram/ClassDiagram_Admin.png)
 ![](ClassDiagram/ClassDiagram_Blog.png)
 
+### Введение
+
+В данном коде представлены классы, описывающие структуру системы управления блогом. Каждый класс имеет свои атрибуты и методы, которые определяют его функциональность.
+
+1. **Класс 1: Пользователь**
+   - Атрибуты: `username`, `password`.
+   - Методы: `login()`, `logout()`.
+
+2. **Класс 2: Статья**
+   - Атрибуты: `title`, `content`, `publishedDate`.
+   - Метод: `addComment(Comment comment)`.
+
+3. **Класс 3: Комментарий**
+   - Атрибуты: `author`, `text`, `date`.
+
+4. **Класс 4: Администратор**
+   - Методы: `createArticle(Article article)`, `editArticle(Article article)`, `deleteArticle(Article article)`.
+
+5. **Класс 5: Блог**
+   - Атрибут: `articles` (список статей).
+   - Методы: `addArticle(Article article)`, `removeArticle(Article article)`.
