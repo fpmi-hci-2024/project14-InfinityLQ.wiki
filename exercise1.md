@@ -1,0 +1,7 @@
+* [Диаграммы деятельности](ActivityDiagrams)
+* [Диаграммы классов и объектов](ClassDiagrams)
+* [Диаграммы последовательности](SequenceDiagrams)
+* [Диаграммы компонентов](ComponentDiagrams)
+* [Диаграмма пакетов](PackageDiagram)
+* [Диаграмма развертывани](DeploymentDiagram)
+* [Схема базы данных ](ERD)
