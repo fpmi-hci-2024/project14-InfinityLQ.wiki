@@ -1,49 +1,92 @@
 <details>
-    <summary>Пример события домена на языке PlantUML</summary>
+    <summary>Большая карта на языке PlantUML</summary>
 
-    ```plantuml
-    @startuml EventStorming
-    skinparam rectangle {
-      BackgroundColor #E0E0E0
-      BorderColor #888888
-    }
+@startuml
+!define RECTANGLE class
+RECTANGLE User {
+    +view recipes
+    +comment on recipes
+    +subscribe to newsletter
+}
 
-    rectangle "Регистрация пользователя" {
-      (Пользователь создан)  // Пользователь зарегистрирован
-      (Email отправлен)      // Уведомление отправлено по электронной почте
-    }
+RECTANGLE Recipe {
+    +create
+    +edit
+    +delete
+}
 
-    rectangle "Обработка заказа" {
-      (Заказ размещен)       // Заказ был размещен
-      (Платеж обработан)     // Платеж был успешно обработан
-    }
+RECTANGLE Comment {
+    +add
+    +edit
+    +delete
+}
 
-    rectangle "Платеж" {
-      (Платеж инициирован)   // Платеж начат
-      (Платеж неудачен)      // Платеж не прошел
-      (Платеж успешен)       // Платеж прошел успешно
-    }
-
-    rectangle "Уведомление" {
-      (Уведомление отправлено) // Уведомление отправлено
-    }
-
-    rectangle "Управление запасами" {
-      (Запасы проверены)     // Проверка наличия товаров на складе
-      (Запасы обновлены)     // Обновление запасов
-    }
-
-    ' Соединение событий стрелками
-    (Пользователь создан) --> (Email отправлен)
-    (Заказ размещен) --> (Платеж инициирован)
-    (Платеж инициирован) --> (Платеж успешен)
-    (Платеж успешен) --> (Уведомление отправлено)
-    (Заказ размещен) --> (Запасы проверены)
-    (Запасы проверены) --> (Запасы обновлены)
-
-    @enduml
-    ```
+User --> Recipe : interacts
+User --> Comment : interacts
+Recipe --> Comment : has
+@enduml
 
 </details>
 
-![](EventS/EventStormingDiagram.png)
+<details>
+    <summary>Моделирование процессов на языке PlantUML</summary>
+
+@startuml
+!define RECTANGLE class
+RECTANGLE RecipeCreation {
+    +start
+    +input ingredients
+    +input instructions
+    +submit
+}
+
+RECTANGLE Commenting {
+    +view recipe
+    +write comment
+    +submit comment
+}
+
+RecipeCreation --> Commenting : user can comment after viewing
+@enduml
+
+</details>
+
+<details>
+    <summary>Разработка программного обеспечения на языке PlantUML</summary>
+
+@startuml
+!define RECTANGLE class
+RECTANGLE User {
+    +userId
+    +name
+    +email
+}
+
+RECTANGLE Recipe {
+    +recipeId
+    +title
+    +ingredients
+    +instructions
+}
+
+RECTANGLE Comment {
+    +commentId
+    +userId
+    +recipeId
+    +content
+}
+
+User --> Recipe : creates
+Recipe --> Comment : has
+User --> Comment : writes
+@enduml
+
+</details>
+
+![](EventStorming/EventStorming.png)
+![](EventStorming/EventStorming-1.png)
+![](EventStorming/EventStorming-2.png)
+
+### Введение
+
+В этом разделе мы используем PlantUML для визуализации различных аспектов системы. Мы разделим их на три основных части: большая карта, моделирование процессов и разработка программного обеспечения. Каждая часть демонстрирует отношения между пользователями, рецептами и комментариями, а также то, как эти функции реализованы в системе.
