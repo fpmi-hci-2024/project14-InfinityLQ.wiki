@@ -7,4 +7,4 @@
 * [объектная модель](object-model)
 * [Стратегия дизайна](design-strategy)
 * [спецификация](specification)
-* [Задание 1](1.md)
+* [Задание 1](exercise1.md)
