@@ -1,2 +1,3 @@
-* [Использование Event Modeling](EventModeling)
-* [Описание событий](Maskdown)
+* [Введение](Introduction)
+* [Использование Event Storming](EventStorming)
+* [Спецификация функциональных требований](Functional_requirements)
