@@ -1,3 +1,2 @@
-* [Введение](Introduction)
-* [Использование Event Storming](EventStorming)
-* [Спецификация функциональных требований](Functional_requirements)
+* [Введение](Introduction4)
+* [Архитектура системы ](C4)
