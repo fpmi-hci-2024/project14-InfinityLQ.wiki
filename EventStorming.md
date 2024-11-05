@@ -1,6 +1,7 @@
 <details>
     <summary>Большая карта на языке PlantUML</summary>
 
+```plantuml
 @startuml
 !define RECTANGLE class
 RECTANGLE User {
@@ -25,12 +26,13 @@ User --> Recipe : interacts
 User --> Comment : interacts
 Recipe --> Comment : has
 @enduml
-
+```
 </details>
 
 <details>
     <summary>Моделирование процессов на языке PlantUML</summary>
 
+```plantuml
 @startuml
 !define RECTANGLE class
 RECTANGLE RecipeCreation {
@@ -48,12 +50,13 @@ RECTANGLE Commenting {
 
 RecipeCreation --> Commenting : user can comment after viewing
 @enduml
-
+```
 </details>
 
 <details>
     <summary>Разработка программного обеспечения на языке PlantUML</summary>
 
+```plantuml
 @startuml
 !define RECTANGLE class
 RECTANGLE User {
@@ -80,7 +83,7 @@ User --> Recipe : creates
 Recipe --> Comment : has
 User --> Comment : writes
 @enduml
-
+```
 </details>
 
 ![](EventStorming/EventStorming.png)

@@ -13,6 +13,7 @@ Brain Storming and The Plot
 <details>
     <summary>Код диаграммы на языке PlantUML</summary>
 
+```plantuml
 @startuml
 !include_once https://raw.githubusercontent.com/chilit-nl/plantuml-event-modeling/main/event-modeling-lib.iuml
 
@@ -27,7 +28,7 @@ $event(Menu Browsed)
 
 $renderEventModelingDiagram()
 @enduml
-
+```
 </details>
 
 ![](EventModeling/EventModeling.png)
@@ -40,6 +41,7 @@ $renderEventModelingDiagram()
 <details>
     <summary>Код диаграммы на языке PlantUML</summary>
 
+```plantuml
 @startuml
 !include_once https://raw.githubusercontent.com/chilit-nl/plantuml-event-modeling/main/event-modeling-lib.iuml
 
@@ -63,6 +65,7 @@ $event(Order Shipped)
 
 $renderEventModelingDiagram()
 @enduml
+```
 </details>
 
 ![](EventModeling/EventModeling-1.png)
@@ -74,6 +77,7 @@ $renderEventModelingDiagram()
 <details>
     <summary>Код диаграммы на языке PlantUML</summary>
 
+```plantuml
 @startuml
 !include_once https://raw.githubusercontent.com/chilit-nl/plantuml-event-modeling/main/event-modeling-lib.iuml
 
@@ -98,7 +102,7 @@ $event(Order Shipped)
 
 $renderEventModelingDiagram()
 @enduml
-
+```
 </details>
 
 ![](EventModeling/EventModeling-2.png)
@@ -112,6 +116,7 @@ $renderEventModelingDiagram()
 <details>
     <summary>Код диаграммы на языке PlantUML</summary>
 
+```plantuml
 @startuml
 !include_once https://raw.githubusercontent.com/chilit-nl/plantuml-event-modeling/main/event-modeling-lib.iuml
 
@@ -143,7 +148,7 @@ $command(Notify Shipping)
 
 $renderEventModelingDiagram()
 @enduml
-
+```
 </details>
 
 ![](EventModeling/EventModeling-3.png)

@@ -11,6 +11,7 @@
 <details>
     <summary>Код диаграммы на языке PlantUML</summary>
 
+```plantuml
 @startuml
 actor "blogger" as bl
 left to right direction
@@ -34,12 +35,13 @@ UC2 <|-- UC4
 UC2 <|-- UC5
 UC2 <|-- UC6
 @enduml
-
+```
 </details>
 
 <details>
     <summary>Диаграмма вариантов использования (Use Case Diagram) на языке PlantUML</summary>
 
+```plantuml
 @startuml UseCaseDiagram
 actor User
 actor Admin
@@ -51,7 +53,7 @@ Admin -> (Remove Product)
 
 (Login) --> (Logout)
 @enduml
-
+```
 </details>
 
 

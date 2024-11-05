@@ -1,19 +1,3 @@
-<details>
-    <summary>Диаграммы компонентов на языке PlantUML</summary>
-
-@startuml ComponentDiagram
-package "Blog System" {
-  [Web Interface] --> [Article Management]
-  [Article Management] --> [Database]
-}
-@enduml
-
-
-</details>
-
-
-![](Component/ComponentDiagram.png)
-
 ### Введение
 
 В данном коде представлена диаграмма компонентов, описывающая архитектуру системы управления блогом. Она визуализирует основные компоненты системы и их взаимодействие.
@@ -28,6 +12,23 @@ package "Blog System" {
 
 3. **Database (База данных)**
    - Компонент, в котором хранятся все данные о статьях, пользователях и комментариях. Он отвечает за долговременное хранение информации и предоставляет доступ к ней другим компонентам.
+   
+<details>
+    <summary>Диаграммы компонентов на языке PlantUML</summary>
+
+```plantuml
+@startuml ComponentDiagram
+package "Blog System" {
+  [Web Interface] --> [Article Management]
+  [Article Management] --> [Database]
+}
+@enduml
+```
+
+</details>
+
+
+![](Component/ComponentDiagram.png)
 
 ### Заключение
 

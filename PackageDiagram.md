@@ -1,22 +1,3 @@
-<details>
-    <summary>Диаграмма пакетов  на языке PlantUML</summary>
-
-@startuml PackageDiagram
-package "User Management" {
-  [User]
-  [Admin]
-}
-
-package "Article Management" {
-  [Article]
-  [Comment]
-}
-@enduml
-
-</details>
-
-![](PackageDiagram/PackageDiagram.png)
-
 ### Введение
 
 В данном коде представлена диаграмма пакетов, описывающая структуру системы управления блогом. Диаграмма показывает, как различные классы группируются в пакеты по их функциональности.
@@ -32,3 +13,23 @@ package "Article Management" {
    - Содержит классы, связанные с управлением статьями и комментариями.
    - **Article (Статья)**: класс, представляющий статью в системе.
    - **Comment (Комментарий)**: класс, представляющий комментарий к статье.
+
+<details>
+    <summary>Диаграмма пакетов  на языке PlantUML</summary>
+
+```plantuml
+@startuml PackageDiagram
+package "User Management" {
+  [User]
+  [Admin]
+}
+
+package "Article Management" {
+  [Article]
+  [Comment]
+}
+@enduml
+```
+</details>
+
+![](PackageDiagram/PackageDiagram.png)

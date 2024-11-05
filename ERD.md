@@ -1,6 +1,7 @@
 <details>
     <summary>Схема базы данных на языке PlantUML</summary>
 
+```plantuml
 @startuml ERDiagram
 entity User {
   +ID : int
@@ -22,7 +23,7 @@ entity Comment {
 User ||--o{ Article : writes
 Article ||--o{ Comment : has
 @enduml
-
+```
 </details>
 
 ![](ERDiagram/ERDiagram.png)
