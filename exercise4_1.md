@@ -2,27 +2,6 @@
 
 ## Модель требований
 
-<details>
-    <summary>Код диаграммы на языке PlantUML</summary>
-
-```plantuml
-@startuml
-actor Пользователь
-
-usecase "Просмотр списка блюд" as UC1
-usecase "Добавить новое блюдо" as UC2
-usecase "Изменить данные блюда " as UC3
-usecase "Удалить блюдо " as UC4
-
-Пользователь --> UC1
-Пользователь --> UC2
-Пользователь --> UC3
-Пользователь --> UC4
-@enduml
-
-</details>
-
-![](exercise4_1/exercise4_1.png)
 
 ### Действующее лицо: Пользователь
 
@@ -50,3 +29,27 @@ usecase "Удалить блюдо " as UC4
  UC2 | Добавить новое блюдо
  UC3 | Изменить данные блюда
  UC4 | Удалить блюдо
+
+
+<details>
+    <summary>Код диаграммы на языке PlantUML</summary>
+
+```plantuml
+@startuml
+actor Пользователь
+
+usecase "Просмотр списка блюд" as UC1
+usecase "Добавить новое блюдо" as UC2
+usecase "Изменить данные блюда " as UC3
+usecase "Удалить блюдо " as UC4
+
+Пользователь --> UC1
+Пользователь --> UC2
+Пользователь --> UC3
+Пользователь --> UC4
+@enduml
+
+</details>
+
+![](exercise4_1/exercise4_1.png)
+
