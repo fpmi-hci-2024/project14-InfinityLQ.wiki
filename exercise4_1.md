@@ -48,7 +48,7 @@ usecase "Удалить блюдо " as UC4
 Пользователь --> UC3
 Пользователь --> UC4
 @enduml
-
+```
 </details>
 
 ![](exercise4_1/exercise4_1.png)
