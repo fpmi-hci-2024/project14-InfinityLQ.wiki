@@ -52,4 +52,4 @@
 
 # Это моя диаграмма базы данных:
 
-<iframe width="800" height="600" src="/home/lq/hciproject/project14-InfinityLQ.wiki/image.png" frameborder="0" allowfullscreen></iframe>
+![](exercise4_2/image.png)
