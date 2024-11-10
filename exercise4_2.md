@@ -48,8 +48,8 @@
  |    | |state_id | Идентификатор состояния клиента | INTEGER
  |    | |user_id | Идентификатор пользователя | INTEGER
 
-# Диаграмма базы данных
+### Диаграмма базы данных
 
-Это моя диаграмма базы данных:
+# Это моя диаграмма базы данных:
 
-<iframe width="800" height="600" src="https://drawsql.app/teams/cool-23/diagrams/4-2nmj" frameborder="0" allowfullscreen></iframe>
+<iframe width="800" height="600" src="/home/lq/hciproject/project14-InfinityLQ.wiki/image.png" frameborder="0" allowfullscreen></iframe>
