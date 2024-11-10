@@ -36,14 +36,14 @@
  |    | address | Уникальный идентификатор заказа | VARCHAR(255)
  |    | country | Страна покупателя (Беларусь/Китай) | VARCHAR(255)
 заказы | orders | id | Уникальный идентификатор заказа | INTEGER
- |    | customer_id | Идентификатор клиента | INTEGER
- |    | status_id | Идентификатор статуса заказа | INTEGER
- |    | delivery_id | Идентификатор доставки | INTEGER
- |    | total_price | Общая стоимость заказа | DOUBLE PRECISION
- |    | date | Дата заказа | DATE
+ |    | |customer_id | Идентификатор клиента | INTEGER
+ |    | |status_id | Идентификатор статуса заказа | INTEGER
+ |    | |delivery_id | Идентификатор доставки | INTEGER
+ |    | |total_price | Общая стоимость заказа | DOUBLE PRECISION
+ |    | |date | Дата заказа | DATE
 клиент | customer | id | Уникальный идентификатор клиента | INTEGER
- |    | name | Имя клиента | VARCHAR(255)
- |    | email | Электронная почта клиента | VARCHAR(255)
- |    | phone | Телефон клиента | VARCHAR(255)
- |    | state_id | Идентификатор состояния клиента | INTEGER
- |    | user_id | Идентификатор пользователя | INTEGER
+ |    | |name | Имя клиента | VARCHAR(255)
+ |    | |email | Электронная почта клиента | VARCHAR(255)
+ |    | |phone | Телефон клиента | VARCHAR(255)
+ |    | |state_id | Идентификатор состояния клиента | INTEGER
+ |    | |user_id | Идентификатор пользователя | INTEGER
