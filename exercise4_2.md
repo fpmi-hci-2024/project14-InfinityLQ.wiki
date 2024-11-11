@@ -50,6 +50,100 @@
 
 ### Диаграмма базы данных
 
+<details>
+    <summary>Код диаграммы на языке PlantUML</summary>
+
+```sql
+CREATE TABLE delivery(
+    id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    data DATE NOT NULL,
+    address TEXT NOT NULL,
+    price DOUBLE NOT NULL
+);
+CREATE TABLE cuisine(
+    id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL
+);
+CREATE TABLE jwt_tokens(
+    id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    published TIMESTAMP NOT NULL,
+    token TEXT NOT NULL,
+    user_id INT NOT NULL
+);
+CREATE TABLE users(
+    id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    login VARCHAR(255) NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    role VARCHAR(255) NOT NULL
+);
+ALTER TABLE
+    users ADD INDEX users_role_index(role);
+CREATE TABLE order_dish(
+    id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    order_id INT NOT NULL,
+    dish_id INT NOT NULL,
+    quantity INT NOT NULL
+);
+CREATE TABLE customer(
+    id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    email VARCHAR(255) NOT NULL,
+    phone VARCHAR(255) NOT NULL,
+    state_id INT NOT NULL,
+    user_id INT NOT NULL
+);
+CREATE TABLE dish(
+    id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    cuisine_id INT NOT NULL,
+    price DOUBLE NOT NULL,
+    quantity INT NOT NULL,
+    country VARCHAR(255) NOT NULL
+);
+CREATE TABLE orders(
+    id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    customer_id INT NOT NULL,
+    status_id INT NOT NULL,
+    delivery_id INT NOT NULL,
+    total_price DOUBLE NOT NULL,
+    date DATE NOT NULL
+);
+CREATE TABLE order_status(
+    id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL
+);
+CREATE TABLE restaurant(
+    id INT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    email VARCHAR(255) NOT NULL,
+    phone VARCHAR(255) NOT NULL,
+    address VARCHAR(255) NOT NULL,
+    country VARCHAR(255) NOT NULL
+);
+ALTER TABLE
+    orders ADD CONSTRAINT orders_id_foreign FOREIGN KEY(id) REFERENCES order_status(id);
+ALTER TABLE
+    customer ADD CONSTRAINT customer_user_id_foreign FOREIGN KEY(user_id) REFERENCES users(id);
+ALTER TABLE
+    order_dish ADD CONSTRAINT order_dish_dish_id_foreign FOREIGN KEY(dish_id) REFERENCES dish(id);
+ALTER TABLE
+    customer ADD CONSTRAINT customer_name_foreign FOREIGN KEY(name) REFERENCES restaurant(name);
+ALTER TABLE
+    jwt_tokens ADD CONSTRAINT jwt_tokens_user_id_foreign FOREIGN KEY(user_id) REFERENCES users(id);
+ALTER TABLE
+    orders ADD CONSTRAINT orders_status_id_foreign FOREIGN KEY(status_id) REFERENCES order_status(name);
+ALTER TABLE
+    orders ADD CONSTRAINT orders_customer_id_foreign FOREIGN KEY(customer_id) REFERENCES customer(id);
+ALTER TABLE
+    orders ADD CONSTRAINT orders_id_foreign FOREIGN KEY(id) REFERENCES delivery(id);
+ALTER TABLE
+    dish ADD CONSTRAINT dish_cuisine_id_foreign FOREIGN KEY(cuisine_id) REFERENCES cuisine(id);
+ALTER TABLE
+    order_dish ADD CONSTRAINT order_dish_order_id_foreign FOREIGN KEY(order_id) REFERENCES orders(id);
+
+```
+</detail>
+
 # Это моя диаграмма базы данных:
 
 ![](exercise4_2/image.png)
